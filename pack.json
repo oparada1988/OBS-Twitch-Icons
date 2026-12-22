@@ -1,7 +1,7 @@
 {
   "id": "com_oparada_ObsTwitchIcons",
   "name": "OBS Twitch Broadcast",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "oparada1988",
   "license": "GPL-3.0-or-later",
   "type": "icon_pack",
@@ -443,5 +443,18 @@
       ],
       "animated": false
     }
-  ]
+  ],
+  "theme_style": {
+    "frame": "glass",
+    "bg_top": "#1A0F30",
+    "bg_bottom": "#0D0818",
+    "border": "#9146FF",
+    "accent": "#9146FF",
+    "accent_secondary": "#C084FC",
+    "muted_accent": "#FF3B5C",
+    "text_primary": "#F6F5FF",
+    "text_secondary": "#B9A8DE",
+    "scanlines": false,
+    "hud_prefix": ""
+  }
 }
