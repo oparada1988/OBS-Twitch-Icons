@@ -1,0 +1,447 @@
+{
+  "id": "com_oparada_ObsTwitchIcons",
+  "name": "OBS Twitch Broadcast",
+  "version": "1.0.0",
+  "author": "oparada1988",
+  "license": "GPL-3.0-or-later",
+  "type": "icon_pack",
+  "scope": "plugin",
+  "target_plugin": "com_oparada_BallistaOBS",
+  "target_plugin_name": "OBS Studio",
+  "animated": true,
+  "description": "Twitch-inspired OBS Studio icon theme for Ballista with deep obsidian-purple glass tiles, electric neon accents, and 32-bit lossless animated Stream LIVE & Record REC WebP icons.",
+  "preview": "assets/icon.png",
+  "icons": [
+    {
+      "id": "stream_idle",
+      "name": "Stream \u2014 Offline",
+      "file": "icons/stream_idle.png",
+      "slot": "stream.idle",
+      "tags": [
+        "obs",
+        "twitch",
+        "stream",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "stream_active",
+      "name": "Stream \u2014 LIVE (Animated)",
+      "file": "icons/stream_active.webp",
+      "slot": "stream.live",
+      "tags": [
+        "obs",
+        "twitch",
+        "stream",
+        "active",
+        "animated"
+      ],
+      "animated": true
+    },
+    {
+      "id": "record_idle",
+      "name": "Record \u2014 Standby",
+      "file": "icons/record_idle.png",
+      "slot": "record.idle",
+      "tags": [
+        "obs",
+        "twitch",
+        "record",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "record_active",
+      "name": "Record \u2014 REC (Animated)",
+      "file": "icons/record_active.webp",
+      "slot": "record.active",
+      "tags": [
+        "obs",
+        "twitch",
+        "record",
+        "active",
+        "animated"
+      ],
+      "animated": true
+    },
+    {
+      "id": "pause_idle",
+      "name": "Record Pause \u2014 Active",
+      "file": "icons/pause_idle.png",
+      "slot": "pause.idle",
+      "tags": [
+        "obs",
+        "twitch",
+        "pause",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "pause_active",
+      "name": "Record Pause \u2014 Paused",
+      "file": "icons/pause_active.png",
+      "slot": "pause.active",
+      "tags": [
+        "obs",
+        "twitch",
+        "pause",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "mic_idle",
+      "name": "Mic Audio \u2014 Mic On",
+      "file": "icons/mic_idle.png",
+      "slot": "mic.unmuted",
+      "tags": [
+        "obs",
+        "twitch",
+        "mic",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "mic_active",
+      "name": "Mic Audio \u2014 Muted",
+      "file": "icons/mic_active.png",
+      "slot": "mic.muted",
+      "tags": [
+        "obs",
+        "twitch",
+        "mic",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "audio_idle",
+      "name": "Desktop Audio \u2014 Audio On",
+      "file": "icons/audio_idle.png",
+      "slot": "audio.unmuted",
+      "tags": [
+        "obs",
+        "twitch",
+        "audio",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "audio_active",
+      "name": "Desktop Audio \u2014 Muted",
+      "file": "icons/audio_active.png",
+      "slot": "audio.muted",
+      "tags": [
+        "obs",
+        "twitch",
+        "audio",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "scene_idle",
+      "name": "Scene Switcher \u2014 Scene",
+      "file": "icons/scene_idle.png",
+      "slot": "scene.idle",
+      "tags": [
+        "obs",
+        "twitch",
+        "scene",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "scene_active",
+      "name": "Scene Switcher \u2014 Program",
+      "file": "icons/scene_active.png",
+      "slot": "scene.program",
+      "tags": [
+        "obs",
+        "twitch",
+        "scene",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "source_idle",
+      "name": "Source Visibility \u2014 Hidden",
+      "file": "icons/source_idle.png",
+      "slot": "source.hidden",
+      "tags": [
+        "obs",
+        "twitch",
+        "source",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "source_active",
+      "name": "Source Visibility \u2014 Visible",
+      "file": "icons/source_active.png",
+      "slot": "source.visible",
+      "tags": [
+        "obs",
+        "twitch",
+        "source",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "replay_idle",
+      "name": "Replay Buffer \u2014 Off",
+      "file": "icons/replay_idle.png",
+      "slot": "replay.idle",
+      "tags": [
+        "obs",
+        "twitch",
+        "replay",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "replay_active",
+      "name": "Replay Buffer \u2014 Clip On",
+      "file": "icons/replay_active.png",
+      "slot": "replay.active",
+      "tags": [
+        "obs",
+        "twitch",
+        "replay",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "chapter_idle",
+      "name": "Chapter Marker \u2014 Chapter",
+      "file": "icons/chapter_idle.png",
+      "slot": "chapter.idle",
+      "tags": [
+        "obs",
+        "twitch",
+        "chapter",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "chapter_active",
+      "name": "Chapter Marker \u2014 Marked!",
+      "file": "icons/chapter_active.png",
+      "slot": "chapter.active",
+      "tags": [
+        "obs",
+        "twitch",
+        "chapter",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "vcam_idle",
+      "name": "Virtual Camera \u2014 Cam Off",
+      "file": "icons/vcam_idle.png",
+      "slot": "vcam.idle",
+      "tags": [
+        "obs",
+        "twitch",
+        "vcam",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "vcam_active",
+      "name": "Virtual Camera \u2014 Cam Live",
+      "file": "icons/vcam_active.png",
+      "slot": "vcam.active",
+      "tags": [
+        "obs",
+        "twitch",
+        "vcam",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "studio_idle",
+      "name": "Studio & Transition \u2014 Studio",
+      "file": "icons/studio_idle.png",
+      "slot": "studio.idle",
+      "tags": [
+        "obs",
+        "twitch",
+        "studio",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "studio_active",
+      "name": "Studio & Transition \u2014 Cut Live",
+      "file": "icons/studio_active.png",
+      "slot": "studio.active",
+      "tags": [
+        "obs",
+        "twitch",
+        "studio",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "media_idle",
+      "name": "Media Source \u2014 Stopped",
+      "file": "icons/media_idle.png",
+      "slot": "media.stopped",
+      "tags": [
+        "obs",
+        "twitch",
+        "media",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "media_active",
+      "name": "Media Source \u2014 Playing",
+      "file": "icons/media_active.png",
+      "slot": "media.playing",
+      "tags": [
+        "obs",
+        "twitch",
+        "media",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "filter_idle",
+      "name": "Source Filter \u2014 FX Off",
+      "file": "icons/filter_idle.png",
+      "slot": "filter.disabled",
+      "tags": [
+        "obs",
+        "twitch",
+        "filter",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "filter_active",
+      "name": "Source Filter \u2014 FX Active",
+      "file": "icons/filter_active.png",
+      "slot": "filter.enabled",
+      "tags": [
+        "obs",
+        "twitch",
+        "filter",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "screenshot_idle",
+      "name": "Screenshot \u2014 Capture",
+      "file": "icons/screenshot_idle.png",
+      "slot": "screenshot.idle",
+      "tags": [
+        "obs",
+        "twitch",
+        "screenshot",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "screenshot_active",
+      "name": "Screenshot \u2014 Snap!",
+      "file": "icons/screenshot_active.png",
+      "slot": "screenshot.active",
+      "tags": [
+        "obs",
+        "twitch",
+        "screenshot",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "collection_idle",
+      "name": "Collection / Profile \u2014 Profile",
+      "file": "icons/collection_idle.png",
+      "slot": "collection.idle",
+      "tags": [
+        "obs",
+        "twitch",
+        "collection",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "collection_active",
+      "name": "Collection / Profile \u2014 Active",
+      "file": "icons/collection_active.png",
+      "slot": "collection.active",
+      "tags": [
+        "obs",
+        "twitch",
+        "collection",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "stats_idle",
+      "name": "OBS Live Stats \u2014 Stats",
+      "file": "icons/stats_idle.png",
+      "slot": "stats.idle",
+      "tags": [
+        "obs",
+        "twitch",
+        "stats",
+        "idle"
+      ],
+      "animated": false
+    },
+    {
+      "id": "stats_active",
+      "name": "OBS Live Stats \u2014 60 FPS",
+      "file": "icons/stats_active.png",
+      "slot": "stats.active",
+      "tags": [
+        "obs",
+        "twitch",
+        "stats",
+        "active"
+      ],
+      "animated": false
+    },
+    {
+      "id": "scene_preview",
+      "name": "Scene Switcher \u2014 Preview",
+      "file": "icons/scene_preview.png",
+      "slot": "scene.preview",
+      "tags": [
+        "obs",
+        "twitch",
+        "scene",
+        "preview"
+      ],
+      "animated": false
+    }
+  ]
+}
